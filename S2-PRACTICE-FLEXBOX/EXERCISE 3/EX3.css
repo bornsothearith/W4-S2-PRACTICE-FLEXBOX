@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+/* Layout container */
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Common styling */
+header, main, footer, .sidebar {
+  border-radius: 0.5rem;
+  color: white;
+  padding: 1rem;
+}
+
+/* Header & Footer */
+header {
+  background-color: #1e90ff;
+}
+footer {
+  background-color: #4169e1;
+}
+
+/* Main + Sidebar container */
+.content {
+  flex: 1;
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* Main area */
+main {
+  flex: 3;
+  background-color: #3cb371;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-content: flex-start;
+  justify-content: flex-start;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  background-color: #ff6347;
+}
+
+/* Items */
+.item {
+  background-color: #2f8d59;
+  border-radius: 0.5rem;
+  flex: 1 1 8rem;
+  min-width: 100px;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

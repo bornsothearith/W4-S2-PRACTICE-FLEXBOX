@@ -1,0 +1,54 @@
+:root {
+  --gutter: #142831;
+  --left-bg: #bfe6e1;
+  --right-bg: #f5cdb6;
+  --item-bg: #8ec6e8;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  height: 100vh;
+}
+
+.main {
+  display: flex;
+  flex: 1;
+}
+
+/* Dark navy side columns */
+.gutter {
+  background: var(--gutter);
+  width: 3cm;
+}
+
+/* Left aqua section */
+.left-section {
+  background: var(--left-bg);
+  flex: 1;
+}
+
+/* Right peach section */
+.right-section {
+  background: var(--right-bg);
+  width: 10cm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1em;
+}
+
+/* Blue boxes */
+.item {
+  background: var(--item-bg);
+  flex: 1;
+  margin: 1em 0;
+}
+
+/* Remove top and bottom extra spacing */
+.item:first-child { margin-top: 0; }
+.item:last-child { margin-bottom: 0; }
